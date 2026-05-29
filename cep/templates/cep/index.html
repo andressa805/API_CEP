@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BUSCANDO CEP</title>
+</head>
+<body>
+    <h2>
+        BUSCAR CEP
+    </h2>
+    <form method="POST"> 
+        {% csrf_token %}
+
+
+        <label>CEP:</label>
+
+        <input type="text" name="cep" value="{{ dados.cep }}">
+
+        <button type="submit">BUSCAR</button>
+
+    </form>
+    <br>
+
+    <label>LOGRADOURO:</label>
+    <input type="text" value="{{ dados.logradouro }}">
+
+    <br><br>
+
+    <label>COMPLEMENTO:</label>
+    <input type="text" value="{{ dados.complemento }}">
+
+    <br><br>
+
+    <label>UNIDADE:</label>
+    <input type="text" value="{{ dados.unidade }}">
+
+    <br><br>
+
+    <label>BAIRRO:</label>
+    <input type="text" value="{{ dados.bairro }}">
+
+    <br><br>
+
+    <label>CIDADE:</label>
+    <input type="text" value="{{ dados.cidade }}">
+
+    <br><br>
+
+    <label>ESTADO:</label>
+    <input type="text" value="{{ dados.estado }}">
+
+    <br><br>
+    
+</body>
+</html>
